@@ -4,7 +4,7 @@
 <br>
 
 # About Me:
-Hi there, I'm Abhishek! An aspiring data scientist experienced in building IOT and AI/ML projects <br>Passionate MCA Student | Versatile Tech Enthusiast<br><br>I’m looking to collaborate on Data science and AI/ML development projects <br>
+Hi there, I'm Abhishek! An aspiring software engineer experienced in building IOT and AI/ML projects <br>Passionate MCA Student | Versatile Tech Enthusiast<br><br>I’m looking to collaborate on full stack and AI/ML development projects <br>
 
 
 ## 🌐 Socials:
