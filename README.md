@@ -1,6 +1,6 @@
 # Hi, I'm Abhishek Vasant Deshmukh 👋
 
-**Full-Stack, AI/LLM Automation & Cloud Engineer** · MCA Student at Goa Business School, Goa University
+**Aspiring Software Engineer** · MCA Student at Goa Business School, Goa University
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-heyitsabhishek.me-0071e3?style=flat&logo=vercel&logoColor=white)](https://heyitsabhishek.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abhishek--deshmukh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-deshmukh-7b9b55245)
