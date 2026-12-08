@@ -18,13 +18,27 @@
 
 ### Featured Projects
 
-| Project | Highlights & Impact | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **ARCTIC — ColdChain Fleet** | Serverless GCP IoT telemetry pipeline with Pub/Sub, Firestore live state, BigQuery analytics, GCS archival, Terraform IaC & webhook alerting | Python, Google Cloud, Terraform, Docker, React | [Repo](https://github.com/abhishek18-blog/New-Cold-Chain-Monitoring) |
-| **Abstracts – ResearchHub** | Deployed research discovery platform serving **30+ users** with Semantic Scholar & OpenAlex APIs, Groq AI chat assistant & JWT/Firebase auth | React, TypeScript, Node.js, Express, MongoDB, Groq | [Live](https://abstracts-research-hub.vercel.app/) · [Repo](https://github.com/abhishek18-blog/Abstracts-researchHub) |
-| **Agentic NL-to-SQL** | Converts natural language to MySQL via Groq (cloud) or Ollama (offline) with context-aware RBAC PII masking & destructive DDL/DML blocking | TypeScript, React, Express, LangChain/Graph, MySQL, MongoDB | [Repo](https://github.com/abhishek18-blog/NLS2SQL-Using-Express-Server) |
-| **Agritech-IOT** | Automated smart irrigation powered by an Agentic AI decision engine (`LLaMA-3.1-8B-Instant` via Groq) & hardware dry-run safety guardrails | Python, Groq API, C++, ESP8266, Blynk IoT | [Repo](https://github.com/abhishek18-blog/Agritech-IOT) |
-| **Artisan’s Canvas** *(Freelance)* | Responsive storefront for local artists featuring dynamic reviews and a custom requirement-based quote inquiry workflow | HTML5, Tailwind CSS, JavaScript, Firebase | [Live](https://canvas-art-five.vercel.app/) · [Repo](https://github.com/abhishek18-blog/canvas-art) |
+<p align="center">
+  <a href="https://github.com/abhishek18-blog/New-Cold-Chain-Monitoring">
+    <img src="coldchain.svg" alt="ARCTIC ColdChain Fleet" width="49%" />
+  </a>
+  <a href="https://github.com/abhishek18-blog/Abstracts-researchHub">
+    <img src="abstracts.svg" alt="Abstracts ResearchHub" width="49%" />
+  </a>
+  <br />
+  <a href="https://github.com/abhishek18-blog/NLS2SQL-Using-Express-Server">
+    <img src="nlp-to-sql.svg" alt="Agentic NL-to-SQL" width="49%" />
+  </a>
+  <a href="https://github.com/abhishek18-blog/Agritech-IOT">
+    <img src="agritech.svg" alt="Agritech-IOT" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://abstracts-research-hub.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Abstracts_ResearchHub-34d399?style=flat&logo=vercel&logoColor=white" alt="Abstracts Live" /></a>
+  <a href="https://canvas-art-five.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Artisan's_Canvas_(Freelance)-0071e3?style=flat&logo=vercel&logoColor=white" alt="Artisan's Canvas Live" /></a>
+  <a href="https://heyitsabhishek.me/"><img src="https://img.shields.io/badge/All_Projects-heyitsabhishek.me-18181b?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 ---
 
