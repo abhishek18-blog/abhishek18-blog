@@ -1,40 +1,66 @@
-<!-- <div align="center">
-  <img src="header.svg" width="100%" alt="Data Analysis and IoT Header"/>
-</div> -->
-<br>
+# Hi, I'm Abhishek Vasant Deshmukh 👋
 
-# About Me:
-Hi there, I'm Abhishek! An aspiring software engineer experienced in building IOT and AI/ML projects <br>Passionate MCA Student | Versatile Tech Enthusiast<br><br>I’m looking to collaborate on full stack and AI/ML development projects <br>
+**Full-Stack, AI/LLM Automation & Cloud Engineer** · MCA Student at Goa Business School, Goa University
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-heyitsabhishek.me-0071e3?style=flat&logo=vercel&logoColor=white)](https://heyitsabhishek.me/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhishek--deshmukh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-deshmukh-7b9b55245)
+[![Email](https://img.shields.io/badge/Email-abhishek.des674%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abhishek.des674@gmail.com)
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-deshmukh-7b9b55245) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abhishek.des674@gmail.com) 
+---
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-# 🚀 Top Projects:
-<p align="center">
-  <a href="https://github.com/abhishek18-blog/fish-disease-detection">
-    <img src="fish-disease.svg" alt="fish-disease-detection" width="48%"/>
-  </a>
-  <a href="https://github.com/abhishek18-blog/Agritech-IOT">
-    <img src="agritech.svg" alt="Agritech-IOT" width="48%"/>
-  </a>
-  <br/>
-  <a href="https://github.com/abhishek18-blog/Abstracts-researchHub">
-    <img src="abstracts.svg" alt="Abstracts-researchHub" width="48%"/>
-  </a>
-  <a href="https://github.com/abhishek18-blog/NLS2SQL-Using-Express-Server">
-    <img src="nlp-to-sql.svg" alt="Natural-language-to-sql" width="48%"/>
-  </a>
-</p>
+### About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+- Building **full-stack web apps**, **agentic LLM automations**, and **serverless Google Cloud pipelines** with a focus on security, reliability, and clean UX.
+- Shipped production platforms with real users (**Abstracts – ResearchHub**, 30+ users) and freelance client work (**Artisan’s Canvas**).
+- **Top 5 Finalist** at *Solve for Goa Hackathon* (GDG Goa & Govt. of Goa, Feb 2026) and **Finalist & Presenter** at *Converge 2.0* (Raj Bhavan, Mar 2025).
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
 
-<br>
-<div align="center">
-  <img src="footer.svg" width="100%" alt="Data Analysis and IoT Footer"/>
-</div>
+### Featured Projects
+
+| Project | Highlights & Impact | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **ARCTIC — ColdChain Fleet** | Serverless GCP IoT telemetry pipeline with Pub/Sub, Firestore live state, BigQuery analytics, GCS archival, Terraform IaC & webhook alerting | Python, Google Cloud, Terraform, Docker, React | [Repo](https://github.com/abhishek18-blog/New-Cold-Chain-Monitoring) |
+| **Abstracts – ResearchHub** | Deployed research discovery platform serving **30+ users** with Semantic Scholar & OpenAlex APIs, Groq AI chat assistant & JWT/Firebase auth | React, TypeScript, Node.js, Express, MongoDB, Groq | [Live](https://abstracts-research-hub.vercel.app/) · [Repo](https://github.com/abhishek18-blog/Abstracts-researchHub) |
+| **Agentic NL-to-SQL** | Converts natural language to MySQL via Groq (cloud) or Ollama (offline) with context-aware RBAC PII masking & destructive DDL/DML blocking | TypeScript, React, Express, LangChain/Graph, MySQL, MongoDB | [Repo](https://github.com/abhishek18-blog/NLS2SQL-Using-Express-Server) |
+| **Agritech-IOT** | Automated smart irrigation powered by an Agentic AI decision engine (`LLaMA-3.1-8B-Instant` via Groq) & hardware dry-run safety guardrails | Python, Groq API, C++, ESP8266, Blynk IoT | [Repo](https://github.com/abhishek18-blog/Agritech-IOT) |
+| **Artisan’s Canvas** *(Freelance)* | Responsive storefront for local artists featuring dynamic reviews and a custom requirement-based quote inquiry workflow | HTML5, Tailwind CSS, JavaScript, Firebase | [Live](https://canvas-art-five.vercel.app/) · [Repo](https://github.com/abhishek18-blog/canvas-art) |
+
+---
+
+### Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Full-Stack & APIs**  
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+
+**AI / LLMs & Automation**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+
+**Cloud, Databases & DevOps**  
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
