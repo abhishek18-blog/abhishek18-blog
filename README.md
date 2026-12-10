@@ -13,21 +13,6 @@
 - **Full-Stack & AI/Cloud Builder:** Developing production MERN & FastAPI applications, agentic LLM workflows (`LangChain`/`LangGraph`, `RAG`, `Groq`, `Ollama`), and event-driven serverless pipelines on **Google Cloud** (`Pub/Sub`, `Cloud Run`, `Firestore`, `BigQuery`, `Cloud Storage`).
 - **Shipped Real-World Work:** Built and deployed [**Abstracts – ResearchHub**](https://abstracts-research-hub.vercel.app/) serving **30+ active users**, engineered an **Agentic NL-to-SQL** system with context-aware RBAC PII masking & **100% destructive DDL/DML interception**, architected **ARCTIC** cutting serverless cloud overhead by **60%**, and delivered [**Artisan’s Canvas**](https://canvas-art-five.vercel.app/) as a Freelance Web Developer.
 - **Links:** [Portfolio (`heyitsabhishek.me`)](https://heyitsabhishek.me/) · [LinkedIn](https://linkedin.com/in/abhishek-deshmukh-7b9b55245) · [GitHub](https://github.com/abhishek18-blog)
-
----
-
-### Certifications & Achievements
-
-**Certifications & Trainings**
-- [**Data Analyst Associate**](https://www.datacamp.com/certificate/DAA0011252764536) — DataCamp *(Issued Aug 2026)*
-- [**AI Fundamentals**](https://www.datacamp.com/skill-verification/AIF0027332164888) — DataCamp *(Issued Aug 2026)*
-- [**SQL (Intermediate)**](https://www.hackerrank.com/certificates/a3c837258d65) — HackerRank *(Issued Jul 2026)*
-- **PCB Design Workshop** — Dhempe College *(Issued Mar 2025)*
-
-**Hackathons & Recognition**
-- **Top 5 Team Finalist** — *Solve for Goa Hackathon* (GDG Goa & Govt. of Goa, Feb 2026) · *Fair Share Water Audit*
-- **Finalist & Presenter** — *Converge 2.0 Academia Industry Summit* (DHE & GSHEC at Raj Bhavan, Mar 2025) · *AquaFeeder*
-- **1st Place, General Quiz** — *Plateaunica* (Goa University, Mar 2026) & *Talash 5.0* (Goa Business School, Jan 2026)
 ---
 
 ### Featured Projects
@@ -53,6 +38,19 @@
   <a href="https://canvas-art-five.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Artisan's_Canvas_(Freelance)-0071e3?style=flat&logo=vercel&logoColor=white" alt="Artisan's Canvas Live" /></a>
   <a href="https://heyitsabhishek.me/"><img src="https://img.shields.io/badge/All_Projects-heyitsabhishek.me-18181b?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
+---
+### Certifications & Achievements
+
+**Certifications & Trainings**
+- [**Data Analyst Associate**](https://www.datacamp.com/certificate/DAA0011252764536) — DataCamp *(Issued Aug 2026)*
+- [**AI Fundamentals**](https://www.datacamp.com/skill-verification/AIF0027332164888) — DataCamp *(Issued Aug 2026)*
+- [**SQL (Intermediate)**](https://www.hackerrank.com/certificates/a3c837258d65) — HackerRank *(Issued Jul 2026)*
+- **PCB Design Workshop** — Dhempe College *(Issued Mar 2025)*
+
+**Hackathons & Recognition**
+- **Top 5 Team Finalist** — *Solve for Goa Hackathon* (GDG Goa & Govt. of Goa, Feb 2026) · *Fair Share Water Audit*
+- **Finalist & Presenter** — *Converge 2.0 Academia Industry Summit* (DHE & GSHEC at Raj Bhavan, Mar 2025) · *AquaFeeder*
+- **1st Place, General Quiz** — *Plateaunica* (Goa University, Mar 2026) & *Talash 5.0* (Goa Business School, Jan 2026)
 
 ---
 
