@@ -5,7 +5,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-heyitsabhishek.me-0071e3?style=flat&logo=vercel&logoColor=white)](https://heyitsabhishek.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abhishek--deshmukh-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-deshmukh-7b9b55245)
 [![Email](https://img.shields.io/badge/Email-abhishek.des674%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abhishek.des674@gmail.com)
-
+![Profile views](https://komarev.com/ghpvc/?username=abhishek18-blog&color=blueviolet&style=flat-square)
 ---
 ### About Me
 
